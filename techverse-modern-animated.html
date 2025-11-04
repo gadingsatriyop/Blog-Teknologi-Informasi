@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechVerse ID | Modern IT Blog</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f7f9fc;
+      color: #333;
+      overflow-x: hidden;
+    }
+    header {
+      background: linear-gradient(90deg, #2196f3, #64b5f6);
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+      animation: fadeIn 1.2s ease-in;
+    }
+    header h1 {
+      font-size: 2.8em;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+    nav {
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: #2196f3;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+    nav a:hover {
+      color: #1565c0;
+      transform: scale(1.05);
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .article {
+      background: white;
+      border-radius: 10px;
+      padding: 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .article:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+    h2 {
+      color: #2196f3;
+    }
+    footer {
+      background: #2196f3;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      margin-top: 40px;
+      animation: fadeIn 1.2s ease-in;
+    }
+    footer a {
+      color: #bbdefb;
+      text-decoration: none;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-10px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TechVerse ID</h1>
+    <p>Explore the Future of Information Technology</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#articles">Blog</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to TechVerse ID</h2>
+    <p>Discover the world of technology where innovation meets creativity. Learn about AI, Cloud Computing, Cybersecurity, and the digital future shaping our world today.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Information Technology</h2>
+    <p>Information Technology connects people, processes, and data. It helps automate work, improve communication, and create new possibilities in every industry.</p>
+    <blockquote>“Technology is best when it brings people together.” — Matt Mullenweg</blockquote>
+  </section>
+
+  <section id="articles">
+    <h2>Latest Articles</h2>
+
+    <div class="article">
+      <h3>🧠 AI and Big Data: The Power Behind Smart Decisions</h3>
+      <p>Artificial Intelligence and Big Data are revolutionizing how businesses make decisions and predict future trends.</p>
+    </div>
+
+    <div class="article">
+      <h3>🔐 Cybersecurity Basics: Keeping Your Data Safe</h3>
+      <p>Learn essential steps to protect your information and stay secure in an increasingly connected world.</p>
+    </div>
+
+    <div class="article">
+      <h3>☁️ Cloud vs Edge Computing: What’s Next?</h3>
+      <p>Understand how Cloud and Edge computing are changing the way we process and deliver data worldwide.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Have a question or want to collaborate? Reach out to us anytime!</p>
+    <p>Email: <a href="mailto:techverseid@gmail.com">techverseid@gmail.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/techverse.id" target="_blank">@techverse.id</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 TechVerse ID | Powered by Technology & Curiosity</p>
+  </footer>
+
+  <script>
+    const sections = document.querySelectorAll('section');
+    const revealOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const rect = sec.getBoundingClientRect();
+        if(rect.top < triggerBottom) sec.classList.add('visible');
+      });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+  </script>
+</body>
+</html>
